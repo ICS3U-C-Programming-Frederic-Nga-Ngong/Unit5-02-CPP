@@ -7,7 +7,7 @@
 #include<iostream>
 #include<string>
 
-void area_triangle(float base, float height) {
+void AreaTriangle(float base, float height) {
     // Calculate area of triangle
     float area = (base * height) / 2;
     std::cout << "The area of the triangle is " << area << " cm²";
@@ -29,7 +29,7 @@ int main() {
         if (height <= 0 || base <= 0) {
             std::cout << "The base and the height should be greater than 0";
         } else {
-            area_triangle(base, height);
+            AreaTriangle(base, height);
         }
     } catch (std::invalid_argument) {
         std::cout << "One of your input is not a valid number. "
